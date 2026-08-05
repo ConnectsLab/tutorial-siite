@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Explore Marv-Tech next-gen tech collection. Filter, search, and sort high-quality gadgets.">
+  <title>All Products | Marv-Tech</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- Navigation Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo" id="header-logo">
+        <span class="logo-dot"></span>Marv-Tech
+      </a>
+
+      <!-- Nav Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" id="nav-home">Home</a></li>
+        <li><a href="products.html" class="active" id="nav-products">Products</a></li>
+        <li><a href="cart.html" id="nav-cart-page">Cart</a></li>
+        <li><a href="checkout.html" id="nav-checkout-page">Checkout</a></li>
+      </ul>
+
+      <!-- Controls -->
+      <div class="nav-controls">
+
+
+        <a href="cart.html" class="cart-icon-wrapper" id="cart-icon-btn" aria-label="View shopping cart">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
+          </svg>
+          <span class="cart-badge" id="cart-count">0</span>
+        </a>
+
+        <button class="menu-toggle-btn" id="menu-toggle" aria-label="Toggle mobile menu">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Products Catalog Wrapper -->
+  <main class="container section-padding">
+    <div class="section-header" style="flex-direction: column; align-items: flex-start; margin-bottom: 24px; gap: 8px;">
+      <div class="section-title">
+        <h1>Tech Collection</h1>
+        <p>Browse our hand-picked catalogue of high-performance accessories.</p>
+      </div>
+    </div>
+
+    <!-- Controls Bar (Search, Category Pills, Sort Options) -->
+    <div class="controls-bar">
+      <!-- Search -->
+      <div class="search-box">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+          stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.637 10.637z" />
+        </svg>
+        <input type="text" id="search-input" placeholder="Search gadgets by name or features...">
+      </div>
+
+      <!-- Sorting -->
+      <div class="sort-box">
+        <select id="sort-select" aria-label="Sort products">
+          <option value="featured">Sort by: Featured</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+        </select>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="categories-container" id="category-pills">
+        <button class="category-pill active" data-category="all">All Tech</button>
+        <button class="category-pill" data-category="Audio">Audio</button>
+        <button class="category-pill" data-category="Wearables">Wearables</button>
+        <button class="category-pill" data-category="Productivity">Productivity</button>
+        <button class="category-pill" data-category="Smart Home">Smart Home</button>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="product-grid" id="products-catalog-container">
+      <!-- Injected dynamically via JS -->
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <a href="index.html" class="footer-logo">
+          <span class="logo-dot"></span>Marv-Tech
+        </a>
+        <p class="footer-text" style="margin-top: 8px;">Providing cutting-edge hardware for the creative mind.</p>
+      </div>
+      <div style="display: flex; gap: 48px; flex-wrap: wrap;">
+        <div>
+          <h4 style="margin-bottom: 12px; font-size: 16px; text-transform: uppercase; color: var(--text-primary);">
+            Navigation</h4>
+          <ul class="footer-links" style="flex-direction: column; gap: 8px;">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="cart.html">Your Cart</a></li>
+            <li><a href="checkout.html">Checkout Page</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="margin-bottom: 12px; font-size: 16px; text-transform: uppercase; color: var(--text-primary);">Niche
+            Categories</h4>
+          <ul class="footer-links" style="flex-direction: column; gap: 8px;">
+            <li><a href="products.html?category=Audio">Audio Equipment</a></li>
+            <li><a href="products.html?category=Wearables">Smart Wearables</a></li>
+            <li><a href="products.html?category=Productivity">Productivity Tools</a></li>
+            <li><a href="products.html?category=Smart Home">Home Automation</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container"
+      style="border-top: 1px solid var(--border-color); margin-top: 32px; padding-top: 24px; text-align: center; justify-content: center;">
+      <p class="footer-text">&copy; 2026 Marv-Tech Inc. Built as an educational learning workspace.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+</body>
+
+</html>

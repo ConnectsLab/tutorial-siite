@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Shop the future at Marv-Tech. Browse premium next-generation audio devices, wearables, smart home hubs, and productivity gadgets.">
+  <title>Marv-Tech | Future Tech Gadgets Store</title>
+  <!-- Google Sans Flex Font from Google Fonts -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- Navigation Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo" id="header-logo">
+        <span class="logo-dot"></span>Marv-Tech
+      </a>
+
+      <!-- Nav Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active" id="nav-home">Home</a></li>
+        <li><a href="products.html" id="nav-products">Products</a></li>
+        <li><a href="cart.html" id="nav-cart-page">Cart</a></li>
+        <li><a href="checkout.html" id="nav-checkout-page">Checkout</a></li>
+      </ul>
+
+      <!-- Controls -->
+      <div class="nav-controls">
+
+        <!-- Cart Badge Icon -->
+        <a href="cart.html" class="cart-icon-wrapper" id="cart-icon-btn" aria-label="View shopping cart">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
+          </svg>
+          <span class="cart-badge" id="cart-count">0</span>
+        </a>
+
+        <!-- Hamburger button for mobile menu -->
+        <button class="menu-toggle-btn" id="menu-toggle" aria-label="Toggle mobile menu">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="badge-tag">Future Tech Today</span>
+          <h1>Upgrade Your Setup. Elevate Your Play.</h1>
+          <p>Explore our highly curated collection of next-generation gadgets, high-fidelity audio equipment, wearables,
+            and smart home productivity tools.</p>
+          <div style="display: flex; gap: 16px; justify-content: center;">
+            <a href="products.html" class="btn" id="hero-cta">Shop Collection</a>
+            <a href="products.html?category=Audio" class="btn btn-secondary">Explore Audio</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Categories Section -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-header" style="justify-content: center; text-align: center;">
+          <div class="section-title">
+            <h2>Curated Niche Categories</h2>
+            <p>Select a category to start customizing your setup</p>
+          </div>
+        </div>
+
+        <div
+          style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; margin-top: 24px;">
+          <a href="products.html?category=Audio" class="product-card"
+            style="padding: 24px; text-align: center; justify-content: center; align-items: center;">
+            <svg style="width: 48px; height: 48px; color: var(--accent-coral); stroke-width: 1.5;"
+              xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
+            </svg>
+            <h3 style="margin-top: 16px; font-size: 20px;">Audio Gear</h3>
+            <p style="color: var(--text-secondary); font-size: 14px; margin-top: 8px;">Studio monitors and wireless
+              audio</p>
+          </a>
+
+          <a href="products.html?category=Wearables" class="product-card"
+            style="padding: 24px; text-align: center; justify-content: center; align-items: center;">
+            <svg style="width: 48px; height: 48px; color: var(--accent-coral); stroke-width: 1.5;"
+              xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <h3 style="margin-top: 16px; font-size: 20px;">Wearables</h3>
+            <p style="color: var(--text-secondary); font-size: 14px; margin-top: 8px;">Health sensors and VR headsets
+            </p>
+          </a>
+
+          <a href="products.html?category=Productivity" class="product-card"
+            style="padding: 24px; text-align: center; justify-content: center; align-items: center;">
+            <svg style="width: 48px; height: 48px; color: var(--accent-coral); stroke-width: 1.5;"
+              xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M3.75 6A2.25 2.25 0 016 3.75h12A2.25 2.25 0 0120.25 6v12A2.25 2.25 0 0118 20.25H6A2.25 2.25 0 013.75 18V6z" />
+            </svg>
+            <h3 style="margin-top: 16px; font-size: 20px;">Productivity</h3>
+            <p style="color: var(--text-secondary); font-size: 14px; margin-top: 8px;">Mechanical keys and mouse inputs
+            </p>
+          </a>
+
+          <a href="products.html?category=Smart Home" class="product-card"
+            style="padding: 24px; text-align: center; justify-content: center; align-items: center;">
+            <svg style="width: 48px; height: 48px; color: var(--accent-coral); stroke-width: 1.5;"
+              xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 100-12 6 6 0 000 12z" />
+            </svg>
+            <h3 style="margin-top: 16px; font-size: 20px;">Smart Home</h3>
+            <p style="color: var(--text-secondary); font-size: 14px; margin-top: 8px;">Speakers and intelligent lights
+            </p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="section-padding"
+      style="background-color: var(--bg-tertiary); transition: background-color var(--transition-normal);">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title">
+            <h2>Featured Gadgets</h2>
+            <p>Highly requested and top-rated by students and professionals</p>
+          </div>
+          <a href="products.html" class="btn btn-secondary">View All Products</a>
+        </div>
+
+        <div class="product-grid" id="featured-products-container">
+          <!-- Dynamic contents loaded from js/products-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Promotional / Newsletter Banner -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="product-card"
+          style="padding: 60px 24px; display: flex; flex-direction: column; align-items: center; text-align: center; border-color: var(--accent-coral);">
+          <span class="badge-tag" style="background-color: rgba(255, 111, 97, 0.1);">Limited Discount</span>
+          <h2 style="font-size: 32px; font-weight: 700; margin-bottom: 12px;">Get 15% Off Your First Purchase</h2>
+          <p style="color: var(--text-secondary); max-width: 500px; margin-bottom: 24px;">Sign up for our tech bulletin.
+            Stay ahead of releases, and unlock the code <strong>TECH15</strong> instantly.</p>
+          <form style="display: flex; gap: 12px; width: 100%; max-width: 450px; flex-wrap: wrap;"
+            onsubmit="event.preventDefault(); showToast('Newsletter subscribed! Code TECH15 activated.');">
+            <input type="email" placeholder="Enter your email address" required
+              style="flex-grow: 1; padding: 12px 16px; background-color: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-sm); color: var(--text-primary); min-width: 200px;">
+            <button type="submit" class="btn" style="flex-grow: 0; min-width: 120px;">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <a href="index.html" class="footer-logo">
+          <span class="logo-dot"></span>Marv-Tech
+        </a>
+        <p class="footer-text" style="margin-top: 8px;">Providing cutting-edge hardware for the creative mind.</p>
+      </div>
+      <div style="display: flex; gap: 48px; flex-wrap: wrap;">
+        <div>
+          <h4 style="margin-bottom: 12px; font-size: 16px; text-transform: uppercase; color: var(--text-primary);">
+            Navigation</h4>
+          <ul class="footer-links" style="flex-direction: column; gap: 8px;">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="cart.html">Your Cart</a></li>
+            <li><a href="checkout.html">Checkout Page</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="margin-bottom: 12px; font-size: 16px; text-transform: uppercase; color: var(--text-primary);">Niche
+            Categories</h4>
+          <ul class="footer-links" style="flex-direction: column; gap: 8px;">
+            <li><a href="products.html?category=Audio">Audio Equipment</a></li>
+            <li><a href="products.html?category=Wearables">Smart Wearables</a></li>
+            <li><a href="products.html?category=Productivity">Productivity Tools</a></li>
+            <li><a href="products.html?category=Smart Home">Home Automation</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container"
+      style="border-top: 1px solid var(--border-color); margin-top: 32px; padding-top: 24px; text-align: center; justify-content: center;">
+      <p class="footer-text">&copy; 2026 Marv-Tech Inc. Built as an educational learning workspace.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Dynamically load first 3 products for the featured section
+    document.addEventListener('DOMContentLoaded', () => {
+      const container = document.getElementById('featured-products-container');
+      if (!container || !window.products) return;
+
+      const featuredItems = window.products.slice(0, 3);
+
+      featuredItems.forEach(product => {
+        const card = document.createElement('div');
+        card.className = 'product-card';
+        card.innerHTML = `
+          <div class="product-image-container">
+            <span class="product-tag">${product.category}</span>
+            ${product.imageSvg}
+          </div>
+          <div class="product-details">
+            <h3 class="product-title">${product.name}</h3>
+            <p class="product-description">${product.description}</p>
+            <div class="product-footer">
+              <span class="product-price">$${product.price.toFixed(2)}</span>
+              <button class="btn add-to-cart-btn" data-id="${product.id}">
+                <svg style="width:18px;height:18px;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.5v15m7.5-7.5h-15" />
+                </svg> Add
+              </button>
+            </div>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+
+      // Hook up Add to Cart buttons
+      container.addEventListener('click', (e) => {
+        const btn = e.target.closest('.add-to-cart-btn');
+        if (!btn) return;
+
+        const id = parseInt(btn.dataset.id, 10);
+        const item = window.products.find(p => p.id === id);
+
+        if (item) {
+          let cart = getCart();
+          const existing = cart.find(p => p.id === id);
+          if (existing) {
+            existing.quantity += 1;
+          } else {
+            cart.push({
+              id: item.id,
+              name: item.name,
+              price: item.price,
+              category: item.category,
+              quantity: 1
+            });
+          }
+          saveCart(cart);
+          showToast(`Added ${item.name} to cart!`);
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>

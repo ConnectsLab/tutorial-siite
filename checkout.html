@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Secure checkout at Marv-Tech. Complete shipping details and submit your simulated tech purchase.">
+  <title>Checkout | Marv-Tech</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- Navigation Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo" id="header-logo">
+        <span class="logo-dot"></span>Marv-Tech
+      </a>
+
+      <!-- Nav Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" id="nav-home">Home</a></li>
+        <li><a href="products.html" id="nav-products">Products</a></li>
+        <li><a href="cart.html" id="nav-cart-page">Cart</a></li>
+        <li><a href="checkout.html" class="active" id="nav-checkout-page">Checkout</a></li>
+      </ul>
+
+      <!-- Controls -->
+      <div class="nav-controls">
+
+
+        <a href="cart.html" class="cart-icon-wrapper" id="cart-icon-btn" aria-label="View shopping cart">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
+          </svg>
+          <span class="cart-badge" id="cart-count">0</span>
+        </a>
+
+        <button class="menu-toggle-btn" id="menu-toggle" aria-label="Toggle mobile menu">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Checkout Container Wrapper -->
+  <main class="container section-padding">
+    <h1 style="font-size: 32px; font-weight: 700; margin-bottom: 32px;">Secure Checkout</h1>
+
+    <!-- No items warning container -->
+    <div class="empty-cart-state" id="empty-checkout-view" style="display: none; padding: 40px 0;">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round"
+          d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z" />
+      </svg>
+      <h3>Checkout is unavailable</h3>
+      <p>Please add products to your cart before proceeding to checkout.</p>
+      <a href="products.html" class="btn">View Tech Catalog</a>
+    </div>
+
+    <!-- Active Checkout Layout -->
+    <div class="checkout-layout" id="active-checkout-view" style="display: none;">
+      <!-- Left side: Entry Forms -->
+      <div class="checkout-form-panel">
+        <form id="checkout-form" novalidate>
+
+          <!-- Section 1: Customer Contact -->
+          <div class="form-section">
+            <h2 class="form-section-title">1. Contact Information</h2>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="you@example.com" required>
+              <span class="error-message" id="email-error">Please enter a valid email address</span>
+            </div>
+          </div>
+
+          <!-- Section 2: Delivery Details -->
+          <div class="form-section">
+            <h2 class="form-section-title">2. Shipping Address</h2>
+            <div class="form-group">
+              <label for="fullname">Full Name</label>
+              <input type="text" id="fullname" placeholder="John Doe" required>
+              <span class="error-message">This field is required</span>
+            </div>
+
+            <div class="form-group">
+              <label for="address">Street Address</label>
+              <input type="text" id="address" placeholder="123 Science Way" required>
+              <span class="error-message">This field is required</span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group no-margin">
+                <label for="city">City</label>
+                <input type="text" id="city" placeholder="Tech City" required>
+                <span class="error-message">This field is required</span>
+              </div>
+              <div class="form-group no-margin">
+                <label for="zipcode">Zip / Postal Code</label>
+                <input type="text" id="zipcode" placeholder="12345" required>
+                <span class="error-message" id="zip-error">Please enter a valid zip code (5 digits)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 3: Payment Mock Details -->
+          <div class="form-section">
+            <h2 class="form-section-title">3. Payment Information</h2>
+            <div class="form-group">
+              <label for="cardname">Name on Card</label>
+              <input type="text" id="cardname" placeholder="John Doe" required>
+              <span class="error-message">This field is required</span>
+            </div>
+
+            <div class="form-group">
+              <label for="cardnumber">Credit Card Number</label>
+              <input type="text" id="cardnumber" placeholder="1234 5678 1234 5678" required>
+              <span class="error-message" id="card-error">Please enter a valid 16-digit card number</span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group no-margin">
+                <label for="cardexpiry">Expiration Date</label>
+                <input type="text" id="cardexpiry" placeholder="MM/YY" required>
+                <span class="error-message" id="expiry-error">Enter expiration MM/YY</span>
+              </div>
+              <div class="form-group no-margin">
+                <label for="cardcvv">CVV</label>
+                <input type="text" id="cardcvv" placeholder="123" required>
+                <span class="error-message" id="cvv-error">Enter 3-digit CVV</span>
+              </div>
+            </div>
+          </div>
+
+        </form>
+      </div>
+
+      <!-- Right side: Compact Items Checklist -->
+      <div>
+        <div class="checkout-summary-panel">
+          <h2 class="summary-title" style="margin-bottom: 16px;">Order Summary</h2>
+
+          <div class="checkout-items-list" id="checkout-items-summary">
+            <!-- Dynamic items row listed here -->
+          </div>
+
+          <div class="summary-row" style="font-size: 14px; margin-bottom: 8px;">
+            <span>Subtotal</span>
+            <span id="checkout-subtotal">$0.00</span>
+          </div>
+
+          <div class="summary-row" id="checkout-promo-row"
+            style="display: none; color: var(--success-color); font-size: 14px; margin-bottom: 8px;">
+            <span>Discount (15%)</span>
+            <span id="checkout-discount">-$0.00</span>
+          </div>
+
+          <div class="summary-row" style="font-size: 14px; margin-bottom: 8px;">
+            <span>Shipping</span>
+            <span>FREE</span>
+          </div>
+
+          <div class="summary-row" style="font-size: 14px; margin-bottom: 8px;">
+            <span>Estimated Tax</span>
+            <span id="checkout-tax">$0.00</span>
+          </div>
+
+          <div class="summary-row total" style="margin-top: 12px; padding-top: 12px; font-size: 18px;">
+            <span>Total</span>
+            <span id="checkout-total">$0.00</span>
+          </div>
+
+          <button type="button" class="btn" id="place-order-btn"
+            style="width: 100%; justify-content: center; margin-top: 24px;">Place Order</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Success Completion Modal Overlay -->
+  <div class="modal-overlay" id="success-modal">
+    <div class="modal-content">
+      <div class="success-circle">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
+          stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+        </svg>
+      </div>
+      <h3>Order Placed Successfully!</h3>
+      <p style="margin-bottom: 8px;">Thank you for your simulated purchase.</p>
+      <p style="font-size: 13px; color: var(--text-secondary); margin-bottom: 24px;">Your order number is <strong
+          id="order-number-val">#EP-90210</strong></p>
+      <button class="btn" id="modal-close-btn" style="width: 100%; justify-content: center;">Continue Shopping</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <a href="index.html" class="footer-logo">
+          <span class="logo-dot"></span>Marv-Tech
+        </a>
+        <p class="footer-text" style="margin-top: 8px;">Providing cutting-edge hardware for the creative mind.</p>
+      </div>
+      <div style="display: flex; gap: 48px; flex-wrap: wrap;">
+        <div>
+          <h4 style="margin-bottom: 12px; font-size: 16px; text-transform: uppercase; color: var(--text-primary);">
+            Navigation</h4>
+          <ul class="footer-links" style="flex-direction: column; gap: 8px;">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="cart.html">Your Cart</a></li>
+            <li><a href="checkout.html">Checkout Page</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="margin-bottom: 12px; font-size: 16px; text-transform: uppercase; color: var(--text-primary);">Niche
+            Categories</h4>
+          <ul class="footer-links" style="flex-direction: column; gap: 8px;">
+            <li><a href="products.html?category=Audio">Audio Equipment</a></li>
+            <li><a href="products.html?category=Wearables">Smart Wearables</a></li>
+            <li><a href="products.html?category=Productivity">Productivity Tools</a></li>
+            <li><a href="products.html?category=Smart Home">Home Automation</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container"
+      style="border-top: 1px solid var(--border-color); margin-top: 32px; padding-top: 24px; text-align: center; justify-content: center;">
+      <p class="footer-text">&copy; 2026 Marv-Tech Inc. Built as an educational learning workspace.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+
+</html>
